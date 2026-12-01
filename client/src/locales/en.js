@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,17 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      orderNumber: 'Order Number',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      submittedDate: 'Submitted',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      status: 'Status',
+      days: '{count} days'
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -127,6 +139,45 @@ export default {
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan a restocking order within budget, prioritized by demand trend',
+    budget: 'Budget',
+    budgetMax: 'Maximum',
+    candidates: 'Restocking Candidates',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time (days)',
+      status: 'Status'
+    },
+    recommended: 'Recommended',
+    overBudget: 'Over budget',
+    summary: {
+      selectedTotal: 'Selected Total',
+      remainingBudget: 'Remaining Budget',
+      itemCount: 'Items Selected',
+      longestLeadTime: 'Longest Lead Time'
+    },
+    days: '{count} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing...',
+    successTitle: 'Order submitted',
+    successMessage: 'Restocking order {orderNumber} has been submitted.',
+    orderNumber: 'Order Number',
+    totalCost: 'Total Cost',
+    leadTime: 'Lead Time',
+    expectedDelivery: 'Expected Delivery',
+    viewOrders: 'View Orders',
+    noRecommended: 'No items fit within the current budget.',
+    noData: 'No forecast data available'
   },
 
   // Finance/Spending
@@ -200,6 +251,7 @@ export default {
 
   // Statuses
   status: {
+    submitted: 'Submitted',
     delivered: 'Delivered',
     shipped: 'Shipped',
     processing: 'Processing',
